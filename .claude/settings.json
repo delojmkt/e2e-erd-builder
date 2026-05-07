@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "erd-builder": {
+      "command": "python",
+      "args": ["C:\\Users\\hivelab\\develop\\e2e-erd-builder\\mcp_server.py"],
+      "env": {}
+    }
+  }
+}
